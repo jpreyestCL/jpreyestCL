@@ -1,8 +1,12 @@
-![header](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=JP%20%7C%20Builder%20%26%20Operator&fontSize=40&fontColor=ffffff&animation=fadeIn)
+# JP Reyes
+
+I build products in Latin America, including Pensó.money, HeySteff and 100 Aventuras.
+
+![JP — Builder and operator](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=JP%20%7C%20Builder%20%26%20Operator&fontSize=40&fontColor=ffffff&animation=fadeIn)
 
 <div align="center">
 
-![Typing](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Entrepreneur+%E2%80%A2+Operator+%E2%80%A2+Builder;Shipping+AI+%26+Linux+from+LatAm;Open+to+collabs+and+serious+clients)
+![Entrepreneur building AI and Linux products in Latin America](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Entrepreneur+%E2%80%A2+Operator+%E2%80%A2+Builder;Shipping+AI+%26+Linux+from+LatAm;Open+to+collabs+and+serious+clients)
 
 ![Status](https://img.shields.io/badge/Status-Available%20for%20Clients-success?style=for-the-badge)
 ![Location](https://img.shields.io/badge/Based%20in-Chile%20%F0%9F%87%A8%F0%9F%87%B1-blue?style=for-the-badge)
